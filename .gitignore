@@ -1,0 +1,8 @@
+.env
+*.json
+!package.json
+tokens*.json
+device*.json
+secrets*
+__pycache__/
+*.pyc
